@@ -90,3 +90,6 @@ footer a{color:var(--ink-2)}
   .shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .sheet{padding:18px 16px}
 }
+.stores{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0}
+.btn{display:inline-block;background:var(--ink);color:var(--sheet);font-weight:600;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:16px}
+.note{color:var(--ink-2,inherit);font-size:15px;margin:0}
